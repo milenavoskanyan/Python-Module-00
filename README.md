@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 General Instructions
+## General Instructions
 
 * [cite_start]**Environment:** Functions must be written in Python 3.10+[cite: 87].
 * [cite_start]**Standards:** Code must respect the **flake8** linter standards[cite: 88].
@@ -15,7 +15,7 @@
 
 ---
 
-## 🛠️ Exercises Overview
+## Exercises Overview
 
 | Exercise | Function Name | File Name | Description |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@
 
 ---
 
-## 🧪 Testing
+## Testing
 
 [cite_start]A `main.py` helper tool is provided in the project attachments to test your exercises easily[cite: 81].
 1. [cite_start]Copy `main.py` to your working directory[cite: 82].
@@ -40,7 +40,7 @@
 
 ---
 
-## 🤖 AI Guidance
+## AI Guidance
 
 * [cite_start]**Purpose:** Use AI to reduce repetitive tasks and build prompting skills[cite: 28, 29].
 * [cite_start]**Responsibility:** Only use AI-generated content that you fully understand and can explain during evaluation[cite: 32, 178].
